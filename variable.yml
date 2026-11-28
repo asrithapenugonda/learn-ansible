@@ -56,7 +56,7 @@
   hosts: all
   become : yes
   tasks:
-    - name: register
+    - name: demo
       ansible.builtin.shell: uptime
       register: OUT
       ansible.builtin.debug:
