@@ -44,3 +44,11 @@
       ansible.builtin.debug:
         msg: URL is {{URL}}
 
+- name: Print all facts
+  hosts: all
+  become: yes
+  tasks:
+    - name: printing all facts
+      ansible.builtin.debug:
+        var: ansible_facts
+
