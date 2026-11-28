@@ -61,5 +61,5 @@
       register: OUT
     - name: printing OUT
       ansible.builtin.debug:
-        msg: "{{OUT}}"
+        msg: "{{OUT.stdout}}"
 
