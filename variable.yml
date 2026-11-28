@@ -59,4 +59,6 @@
     - name: register
       ansible.builtin.shell: uptime
       register: OUT
+      ansible.builtin.debug:
+        msg: "{{OUT}}"
 
