@@ -52,3 +52,11 @@
       ansible.builtin.debug:
         var: ansible_facts
 
+- name: demo on run time variable register
+  hosts: all
+  become : yes
+  tasks:
+    - name: register
+      ansible.builtin.shell: uptime
+      register: OUT
+
