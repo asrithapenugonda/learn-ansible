@@ -1,5 +1,5 @@
 - name: Declaring Variable at play level
-  hosts: local
+  hosts: all
   become: yes
   vars:
     URL: play.example.com
