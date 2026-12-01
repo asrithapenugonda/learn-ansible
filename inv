@@ -1,1 +1,1 @@
-localhost URL=inv.example.com
+localhost ansible_connection=local URL=inv.example.com
