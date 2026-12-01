@@ -1,5 +1,6 @@
 - name: Declaring Variable at play level
   hosts: all
+  connection: local
   become: yes
   vars:
     URL: play.example.com
