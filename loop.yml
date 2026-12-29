@@ -1,0 +1,10 @@
+- name: DEmo on loop
+  hosts: all
+  tasks:
+    - name: Demo on loop
+      ansible.builtin.debug:
+        msg: fruit name is {{}}
+    - loop:
+        - apple
+        - banana
+        - guava
