@@ -3,7 +3,7 @@
   tasks:
     - name: Demo on loop
       ansible.builtin.debug:
-        msg: fruit name is {{}}
+        msg: fruit name is {{item}}
       loop:
         - apple
         - guava
