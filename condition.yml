@@ -1,0 +1,6 @@
+- name : demo on conditions
+  hosts: all
+  tasks:
+    ansible.builtin.debug:
+      msg: fruit name is apple
+      when: "fruit_name == apple"
