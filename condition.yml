@@ -5,3 +5,8 @@
       ansible.builtin.debug:
         msg: fruit name is apple
       when: fruit == "apple"
+
+    - name : numerical conditions
+      debug:
+        msg: a is grethan 10
+      when: a > 10
