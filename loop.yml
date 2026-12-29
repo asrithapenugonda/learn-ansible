@@ -4,7 +4,7 @@
     - name: Demo on loop
       ansible.builtin.debug:
         msg: fruit name is {{}}
-    - loop:
+      loop:
         - apple
-        - banana
         - guava
+        - banana
